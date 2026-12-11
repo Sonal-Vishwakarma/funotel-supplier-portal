@@ -4,7 +4,7 @@
 
 ### Where hotels, venues and activity providers run their side of Funotel: services, bookings, check-ins, finance and reports
 
-**Product owner:** SoftDef &nbsp;·&nbsp; **My role:** Full Stack Developer (frontend of the portal)
+**Product owner:** SoftDef &nbsp;·&nbsp; **My role:** Full Stack Developer (frontend of the portal) &nbsp;·&nbsp; **Sep 2025 – Apr 2026**
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
@@ -33,9 +33,9 @@ Screens for **12+ modules** of the portal:
 
 | Module | What a supplier can do |
 |---|---|
-| **Registration and sign-in** | Join Funotel as a supplier and sign in |
+| **Registration and sign-in** | Join Funotel as a supplier through a multi-step registration, and sign in |
 | **Dashboard** | See bookings and service performance at a glance, with charts |
-| **Services** | Add and edit services, approval status, multiple languages, photo, reel and video-ad uploads |
+| **Services** | A service setup wizard: add and edit services, approval status, multiple languages, photo, reel and video-ad uploads |
 | **Bookings and slots** | All bookings, add a booking, a bookings calendar, and time-slot booking operations |
 | **Check-ins** | Check guests in and see all check-ins |
 | **Finance** | Bank account set-up, bookings and settlements |
@@ -46,7 +46,9 @@ Screens for **12+ modules** of the portal:
 | **Change logs** | See what changed and when |
 
 **Also:**
-- **11 shared React hooks**, reused across modules.
+- **11 shared React hooks and 2 keyboard hooks** that replaced duplicated logic in 15 files (about 110 lines removed) and added Escape and arrow-key support.
+- **Fixed Next.js hydration (SSR/CSR) mismatches** across the app and moved hard-coded values into shared constants.
+- **Rebuilt reusable components:** tables, modals, buttons, search and select, plus a responsive header and sidebar.
 - **Faster APIs:** cut API response time by 20%.
 - Large data tables with sorting, filtering and paging (AG Grid), forms with validation (React Hook Form) and charts (Chart.js).
 
@@ -58,7 +60,7 @@ Screens for **12+ modules** of the portal:
 
 ## My role
 
-Full Stack Developer at SoftDef: built the portal screens above and the shared hooks, connected them to the Funotel APIs and
+Full Stack Developer at SoftDef: built the portal screens above and the shared hooks, connected them to the Node.js / Express / MongoDB backend and
 took them from design to production with the backend and product teams.
 
 ---
